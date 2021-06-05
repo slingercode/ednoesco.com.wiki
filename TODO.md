@@ -1,3 +1,4 @@
-* Use typescript (because I want 😑)
+* ✅ Use typescript (because I want 😑)
 * Update dependencies
-* Create general layout
+* ✅ Create general layout
+* Create theme
