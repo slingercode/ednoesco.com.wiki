@@ -1,3 +1,3 @@
-* [] Use typescript (because I want 😑)
-* [] Update dependencies
-* [] Create general layout
+* Use typescript (because I want 😑)
+* Update dependencies
+* Create general layout
