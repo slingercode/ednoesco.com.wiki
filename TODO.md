@@ -5,6 +5,7 @@
 * ✅ Remove typescript (because I want 🤭)
 * ✅ Not build time pages? Yes, try this [Incremental Static Regeneration](https://nextjs.org/docs/basic-features/data-fetching#incremental-
 static-regeneration)
+* Integrate [Radix UI](https://radix-ui.com)
 * Create new header with links
 * Remove content from footer
 * Add new properties to Otaku
