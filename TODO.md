@@ -2,5 +2,13 @@
 * ✅ Update dependencies
 * ✅ Create general layout
 * ✅ Connect Notion
-* Remove typescript (because I want 🤭)
-* Not build time pages? Yes, try this [Incremental Static Regeneration](https://nextjs.org/docs/basic-features/data-fetching#incremental-static-regeneration)
+* ✅ Remove typescript (because I want 🤭)
+* ✅ Not build time pages? Yes, try this [Incremental Static Regeneration](https://nextjs.org/docs/basic-features/data-fetching#incremental-
+static-regeneration)
+* Create new header with links
+* Remove content from footer
+* Add new properties to Otaku
+* Create documentation of models on the wiki
+* Manage Images
+* Sort items on retrieve
+* Filter results on the view?
