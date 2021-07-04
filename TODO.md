@@ -7,8 +7,8 @@
 * ✅ Integrate [Radix UI](https://radix-ui.com)
 * ✅ Create new header with links
 * ✅ Remove content from footer
-* Add new properties to Otaku
+* ✅ Add new properties to Otaku
 * Create documentation of models on the wiki
 * Manage Images
 * ✅ Sort items on retrieve
-* Filter results on the view? 
+* Filter results on the view? ... Filter results on the view
