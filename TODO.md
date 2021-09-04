@@ -9,7 +9,8 @@
 * ✅ Remove content from footer
 * ✅ Add new properties to Otaku
 * Create documentation of models on the wiki
-* Manage Images
+* ✅ Manage Images
 * ✅ Sort items on retrieve
+* Create hover state on links
 * Filter results on the view? ... Filter results on the view
 * Create a new page with the countdown to certain events (just what i saw on twitter)
