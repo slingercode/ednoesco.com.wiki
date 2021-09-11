@@ -12,5 +12,8 @@
 * ✅ Manage Images
 * ✅ Sort items on retrieve
 * Create hover state on links
-* Filter results on the view? ... Filter results on the view
-* Create a new page with the countdown to certain events (just what i saw on twitter)
+* ✅ Filter results on the view? ... Filter results on the view
+* ⚠️ Create a new page with the countdown to certain events (just what i saw on twitter)
+  * Is not working properly
+* ✅ Create bonk param
+* Create a page to display all the cool tech that I'm using :3 
