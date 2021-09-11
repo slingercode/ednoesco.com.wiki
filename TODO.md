@@ -17,5 +17,5 @@
   * Is not working properly
 * ✅ Create bonk param
 * Create a cool bonk banner when query is present
-* Create preview of link
+* ✅ Create preview of link
 * Create a page to display all the cool tech that I'm using :3 
