@@ -19,3 +19,4 @@
 * Create a cool bonk banner when query is present
 * ✅ Create preview of link
 * Create a page to display all the cool tech that I'm using :3 
+* Create a new instance of [Cloudinary](https://cloudinary.com)
