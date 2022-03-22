@@ -16,6 +16,8 @@ vercel env pull .env.local
 yarn prisma generate
 ```
 
+<br />
+
 ### Update Prisma Schema
 
 ```shell
